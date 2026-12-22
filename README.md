@@ -3,7 +3,7 @@
 [![Modrinth](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_vector.svg)](https://modrinth.com/project/dPyoOdaD)
 [![GitHub](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/github_vector.svg)](https://github.com/HMLabs-Gaming/attribute-pvp-helper)
 
-A client-side PvP helper for Minecraft 26.4 (Fabric). This is my own continuation of the original [Attribute PVP Helper](https://modrinth.com/project/D7LBHzLK) by ViratS-best, updated to Minecraft 26.4, Java 25 and renamed to `attribute-pvp-helper-reforged`.
+A client-side PvP helper for Minecraft 26.4.1 (Fabric). This is my own continuation of the original [Attribute PVP Helper](https://modrinth.com/project/D7LBHzLK) by ViratS-best, updated to Minecraft 26.4.1, Java 25 and renamed to `attribute-pvp-helper-reforged`.
 
 All features run locally on your client. The mod only registers a few no-op lifecycle hooks on the server side; it adds no new blocks, items or commands.
 
@@ -17,14 +17,14 @@ All features run locally on your client. The mod only registers a few no-op life
 
 ## Requirements
 
-- Minecraft **26.4**
+- Minecraft **26.4.1**
 - Fabric Loader **0.20.1 or higher**
-- Fabric API **0.169.4 or higher**
+- Fabric API **0.170.0 or higher**
 - Java **25**
 
 ## Installation
 
-1. Copy `attribute-pvp-helper-reforged-26.4-1.0.0.jar` into your `mods/` folder.
+1. Copy `attribute-pvp-helper-reforged-26.4.1-1.0.0.jar` into your `mods/` folder.
 2. Launch Minecraft with the Fabric profile.
 3. That's it – the helper runs entirely on your client, no server mod required.
 
@@ -36,7 +36,7 @@ I use the Gradle wrapper, no global Gradle needed:
 ./gradlew build
 ```
 
-The finished jar ends up in `build/libs/attribute-pvp-helper-reforged-26.4-1.0.0.jar`.
+The finished jar ends up in `build/libs/attribute-pvp-helper-reforged-26.4.1-1.0.0.jar`.
 
 To launch a dev client (for testing in singleplayer):
 
