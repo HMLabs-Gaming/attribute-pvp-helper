@@ -1,4 +1,4 @@
-package de.henrymmey.attributepvphelperreforged.handler;
+package eu.hmlabs.mods.attributepvphelperreforged.handler;
 
 import net.minecraft.client.Minecraft;
 import net.minecraft.world.entity.LivingEntity;

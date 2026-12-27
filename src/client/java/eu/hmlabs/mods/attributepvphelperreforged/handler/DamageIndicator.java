@@ -1,4 +1,4 @@
-package de.henrymmey.attributepvphelperreforged.handler;
+package eu.hmlabs.mods.attributepvphelperreforged.handler;
 
 import net.minecraft.network.chat.Component;
 import net.minecraft.ChatFormatting;

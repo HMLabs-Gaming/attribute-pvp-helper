@@ -1,6 +1,6 @@
 {
 	"required": true,
-	"package": "de.henrymmey.attributepvphelperreforged.mixin",
+	"package": "eu.hmlabs.mods.attributepvphelperreforged.mixin",
 	"compatibilityLevel": "JAVA_25",
 	"mixins": [
 		"ExampleMixin",

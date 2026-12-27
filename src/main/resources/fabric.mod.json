@@ -13,8 +13,8 @@
   "icon": "assets/attribute-pvp-helper-reforged/icon.png",
   "environment": "*",
   "entrypoints": {
-    "main": ["de.henrymmey.attributepvphelperreforged.SpearEnchantmentBooster"],
-    "client": ["de.henrymmey.attributepvphelperreforged.ExampleModClient"]
+    "main": ["eu.hmlabs.mods.attributepvphelperreforged.SpearEnchantmentBooster"],
+    "client": ["eu.hmlabs.mods.attributepvphelperreforged.ExampleModClient"]
   },
   "mixins": [
     "attribute-pvp-helper-reforged.mixins.json",

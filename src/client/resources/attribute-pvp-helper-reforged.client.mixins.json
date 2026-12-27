@@ -1,6 +1,6 @@
 {
 	"required": true,
-	"package": "de.henrymmey.attributepvphelperreforged.mixin.client",
+	"package": "eu.hmlabs.mods.attributepvphelperreforged.mixin.client",
 	"compatibilityLevel": "JAVA_25",
 	"client": [
 		"ExampleClientMixin"

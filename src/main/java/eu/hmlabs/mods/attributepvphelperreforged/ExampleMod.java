@@ -1,4 +1,4 @@
-package de.henrymmey.attributepvphelperreforged;
+package eu.hmlabs.mods.attributepvphelperreforged;
 
 import net.fabricmc.api.ModInitializer;
 

@@ -1,4 +1,4 @@
-package de.henrymmey.attributepvphelperreforged.handler;
+package eu.hmlabs.mods.attributepvphelperreforged.handler;
 
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;

@@ -1,4 +1,4 @@
-package de.henrymmey.attributepvphelperreforged.mixin;
+package eu.hmlabs.mods.attributepvphelperreforged.mixin;
 
 import net.minecraft.server.MinecraftServer;
 import org.spongepowered.asm.mixin.Mixin;
@@ -7,8 +7,9 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(MinecraftServer.class)
-public class SpearOptimizationMixin {
-	@Inject(at = @At("HEAD"), method = "tickServer")
-	private void optimizeNetworkTick(CallbackInfo info) {
+public class ExampleMixin {
+	@Inject(at = @At("HEAD"), method = "loadLevel")
+	private void init(CallbackInfo info) {
+		// This code is injected into the start of MinecraftServer.loadLevel()V
 	}
 }

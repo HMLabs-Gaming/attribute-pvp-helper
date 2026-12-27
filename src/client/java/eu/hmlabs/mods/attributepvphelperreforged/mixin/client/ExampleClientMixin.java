@@ -1,4 +1,4 @@
-package de.henrymmey.attributepvphelperreforged.mixin.client;
+package eu.hmlabs.mods.attributepvphelperreforged.mixin.client;
 
 import net.minecraft.client.Minecraft;
 import org.spongepowered.asm.mixin.Mixin;

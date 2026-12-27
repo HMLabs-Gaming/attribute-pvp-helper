@@ -24,7 +24,7 @@ All features run locally on your client. The mod only registers a few no-op life
 
 ## Installation
 
-1. Copy `attribute-pvp-helper-reforged-26.4.1-1.0.0.jar` into your `mods/` folder.
+1. Copy `attribute-pvp-helper-reforged-26.4.1-1.1.0.jar` into your `mods/` folder.
 2. Launch Minecraft with the Fabric profile.
 3. That's it – the helper runs entirely on your client, no server mod required.
 
@@ -36,7 +36,7 @@ I use the Gradle wrapper, no global Gradle needed:
 ./gradlew build
 ```
 
-The finished jar ends up in `build/libs/attribute-pvp-helper-reforged-26.4.1-1.0.0.jar`.
+The finished jar ends up in `build/libs/attribute-pvp-helper-reforged-26.4.1-1.1.0.jar`.
 
 To launch a dev client (for testing in singleplayer):
 
